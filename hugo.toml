@@ -1,4 +1,4 @@
-baseURL = 'https://kokkos.org/'
+baseURL = 'https://dalg24.github.io/kokkos.github.io/'
 locale = 'en-US'
 title = 'Kokkos'
 disablePathToLower = true
